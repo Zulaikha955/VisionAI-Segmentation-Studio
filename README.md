@@ -6,6 +6,7 @@ An interactive computer-vision app that **detects objects with YOLOv8 and cuts t
 
 <img width="950" height="436" alt="image" src="https://github.com/user-attachments/assets/25059bda-efc7-4f3e-9311-739102e48a2d" />
 <img width="944" height="433" alt="image" src="https://github.com/user-attachments/assets/acb34242-61e0-48a6-b556-9f3f5254c21c" />
+<img width="929" height="379" alt="image" src="https://github.com/user-attachments/assets/26a994f4-80a8-4c85-9580-e00a76dd3197" />
 
 
 ---
