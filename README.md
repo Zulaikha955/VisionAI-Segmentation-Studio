@@ -4,7 +4,9 @@ An interactive computer-vision app that **detects objects with YOLOv8 and cuts t
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zulaikha955/VisionAI-Segmentation-Studio/blob/main/VisionAI_Colab.ipynb)
 
-> 📸 _Add screenshots of the three modes here._
+<img width="950" height="436" alt="image" src="https://github.com/user-attachments/assets/25059bda-efc7-4f3e-9311-739102e48a2d" />
+<img width="944" height="433" alt="image" src="https://github.com/user-attachments/assets/acb34242-61e0-48a6-b556-9f3f5254c21c" />
+
 
 ---
 
